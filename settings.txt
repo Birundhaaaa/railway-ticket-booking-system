@@ -1,1 +1,1 @@
-"SETTINGS CODE"
+"Settings code" 
